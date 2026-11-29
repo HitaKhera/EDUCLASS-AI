@@ -44,6 +44,15 @@ st.markdown(
         padding: .45rem .65rem;
         margin-bottom: .25rem;
     }
+    [data-testid="stRadio"] label,
+    [data-testid="stRadio"] label p {
+        color: #263B53 !important;
+        opacity: 1 !important;
+    }
+    [data-testid="stSidebar"] [data-testid="stRadio"] label,
+    [data-testid="stSidebar"] [data-testid="stRadio"] label p {
+        color: #F7FAFE !important;
+    }
     [data-testid="stMetric"] {
         background: #FFFFFF;
         border: 1px solid var(--border);
@@ -53,6 +62,52 @@ st.markdown(
     }
     [data-testid="stMetricLabel"] { color: var(--muted) !important; font-weight: 600; }
     [data-testid="stMetricValue"] { color: var(--navy-dark) !important; font-weight: 750; }
+
+    /* Force readable labels and light input fields, regardless of app theme */
+    [data-testid="stWidgetLabel"],
+    [data-testid="stWidgetLabel"] *,
+    [data-testid="stTextInput"] label,
+    [data-testid="stTextInput"] label *,
+    [data-testid="stFileUploader"] label,
+    [data-testid="stFileUploader"] label *,
+    .stTextInput label,
+    .stTextInput label p {
+        color: #263B53 !important;
+        opacity: 1 !important;
+        font-weight: 600 !important;
+    }
+
+    [data-testid="stTextInput"] input,
+    [data-testid="stNumberInput"] input,
+    [data-testid="stTextArea"] textarea,
+    [data-baseweb="input"] input,
+    [data-baseweb="textarea"] textarea {
+        background: #FFFFFF !important;
+        color: #172B43 !important;
+        -webkit-text-fill-color: #172B43 !important;
+        border: 1px solid #B9C8D9 !important;
+        border-radius: 8px !important;
+    }
+
+    [data-testid="stTextInput"] input::placeholder,
+    [data-testid="stTextArea"] textarea::placeholder {
+        color: #718096 !important;
+        -webkit-text-fill-color: #718096 !important;
+        opacity: 1 !important;
+    }
+
+    [data-testid="stTabs"] button {
+        color: #31465F !important;
+        font-weight: 650 !important;
+    }
+    [data-testid="stTabs"] button[aria-selected="true"] {
+        color: #17365D !important;
+        border-bottom-color: #2F65A7 !important;
+    }
+    [data-testid="stTabs"] [data-baseweb="tab-highlight"] {
+        background-color: #2F65A7 !important;
+    }
+
     div.stButton > button, div.stFormSubmitButton > button {
         background: var(--navy); color: white; border: 1px solid var(--navy);
         border-radius: 9px; min-height: 2.45rem; font-weight: 650;
