@@ -678,6 +678,8 @@ elif page == "Bulk Upload":
                 # ---------------------------------------------------------
 # HUMAN REVIEW
 # ---------------------------------------------------------
+        except Exception as e:
+            st.error(f"Unable to read this CSV file: {e}")
 elif page == "Human Review":
 
     page_header(
